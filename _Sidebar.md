@@ -1,2 +1,2 @@
 * [Home](https://github.com/joaovicente/sandbox/wiki)
-  * Getting Started
+  * [Getting started](https://github.com/joaovicente/sandbox/wiki/Getting-started)
