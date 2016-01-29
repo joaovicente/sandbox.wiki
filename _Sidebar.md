@@ -1,2 +1,2 @@
-* Overview
+* Home
   * Getting Started
