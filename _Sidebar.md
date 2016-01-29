@@ -1,2 +1,2 @@
-* [https://github.com/joaovicente/sandbox/wiki](Home)
+* [Home](https://github.com/joaovicente/sandbox/wiki)
   * Getting Started
